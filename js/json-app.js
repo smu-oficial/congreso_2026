@@ -1,10 +1,5 @@
 "use strict";
 window.addEventListener("load", function () {
-  /**
-   * Code to print JSON data in web page via HttpRequest
-   * @author Dario Rodal <dario.rodal.s@gmail.com>
-   * @version 1.1.0
-   */
   const requestURL = "js/data.json"; // local API URL
   const http = new XMLHttpRequest();
   http.open("get", requestURL, true);
